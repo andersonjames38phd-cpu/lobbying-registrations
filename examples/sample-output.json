@@ -1,0 +1,129 @@
+[
+  {
+    "client": "HOLY NAME MEDICAL CENTER",
+    "clientDescription": "Acute care hospital",
+    "clientState": "NJ",
+    "clientCountry": "United States of America",
+    "lobbyingFirm": "CHARTWELL STRATEGY GROUP LLC",
+    "firmDescription": "Public/Government Affairs",
+    "isInHouse": false,
+    "effectiveDate": "2026-12-01",
+    "postedDate": "2026-12-14",
+    "filingType": "Registration",
+    "issueAreas": [
+      "Health Issues",
+      "Budget/Appropriations",
+      "Medicare/Medicaid"
+    ],
+    "issueCodes": [
+      "HCR",
+      "BUD",
+      "MMM"
+    ],
+    "specificIssues": "Provide representation on issues specific to federal funding and reimbursement for graduate medical education residency programs.",
+    "lobbyists": [
+      "Matt Epperly",
+      "Janet Nice",
+      "Adam Bordes",
+      "Oswaldo J Palomo"
+    ],
+    "formerGovernmentPositions": [
+      "Janet Nice: L.A., Rep. Darin Lahood, Staff Assistant, Sen. Pat Toomey",
+      "Adam Bordes: Committee on Oversight and Government Reform; Office of Congressman Louis Stokes; Office of Congressman William L. Clay, Sr.",
+      "Oswaldo J Palomo: L.A., Rep. Walsh; Staff Assistant, Rep. Walsh"
+    ],
+    "governmentEntities": [],
+    "foreignEntities": [],
+    "affiliatedOrganizations": [],
+    "firmAddress": "1730 Pennsylvania Ave, Suite 200",
+    "firmCity": "Washington",
+    "firmState": "DC",
+    "firmZip": "20006",
+    "firmContact": "Oswaldo Palomo",
+    "firmPhone": "+1 202-999-8054",
+    "filingUrl": "https://lda.gov/filings/public/filing/a699cb04-c1d8-4916-a4cb-bd9b768fcd59/print/",
+    "registrantId": 401104750,
+    "clientId": 76408
+  },
+  {
+    "client": "HOME CARE ASSOCIATION OF AMERICA",
+    "clientDescription": "Law Firm",
+    "clientState": "DC",
+    "clientCountry": "United States of America",
+    "lobbyingFirm": "HOLLAND & KNIGHT LLP",
+    "firmDescription": "Law Firm",
+    "isInHouse": false,
+    "effectiveDate": "2026-12-01",
+    "postedDate": "2026-12-14",
+    "filingType": "Registration",
+    "issueAreas": [
+      "Health Issues",
+      "Medicare/Medicaid"
+    ],
+    "issueCodes": [
+      "HCR",
+      "MMM"
+    ],
+    "specificIssues": "Federal legislation, appropriations and regulatory policy affecting human tissue donation, recovery, processing and transplantation, including FDA oversight of human cells, tissues and cellular and tissue-based products.",
+    "lobbyists": [
+      "Larry Bucshon",
+      "Miranda Franco",
+      "Robert Hunt Bradner",
+      "Jennifer Hananoki",
+      "Jordan Brossi"
+    ],
+    "formerGovernmentPositions": [
+      "Larry Bucshon: Member, U.S. House of Representatives",
+      "Jordan Brossi: Staff Assist., Leg. Corr., Sen. Tammy Baldwin; Leg. Corr., Sen. Joe Manchin; LA, Rep. Susie Lee; Health LA, Health Policy Advisor, Rep. Anna Eshoo"
+    ],
+    "governmentEntities": [],
+    "foreignEntities": [],
+    "affiliatedOrganizations": [],
+    "firmAddress": "800 17th Street NW, Suite 1100",
+    "firmCity": "Washington",
+    "firmState": "DC",
+    "firmZip": "20006",
+    "firmContact": "Richard Gold",
+    "firmPhone": "+1 202-955-3000",
+    "filingUrl": "https://lda.gov/filings/public/filing/8f35efd6-a099-402a-baf1-d4149219126c/print/",
+    "registrantId": 18466,
+    "clientId": 76405
+  },
+  {
+    "client": "GOLD FIELDS LIMITED",
+    "clientDescription": "mining",
+    "clientState": null,
+    "clientCountry": "South Africa",
+    "lobbyingFirm": "CLEWETT GLOBAL SERVICES",
+    "firmDescription": null,
+    "isInHouse": false,
+    "effectiveDate": "2026-12-14",
+    "postedDate": "2026-12-14",
+    "filingType": "Registration",
+    "issueAreas": [
+      "Natural Resources",
+      "Foreign Relations"
+    ],
+    "issueCodes": [
+      "NAT",
+      "FOR"
+    ],
+    "specificIssues": "International mining issues generally",
+    "lobbyists": [
+      "Todd Clewett"
+    ],
+    "formerGovernmentPositions": [],
+    "governmentEntities": [],
+    "foreignEntities": [],
+    "affiliatedOrganizations": [],
+    "firmAddress": "1478 Waggaman Circle",
+    "firmCity": "Mclean",
+    "firmState": "VA",
+    "firmZip": "22101",
+    "firmContact": "Derek Ross",
+    "firmPhone": "+1 202-816-2021",
+    "filingUrl": "https://lda.gov/filings/public/filing/5673eb30-b0bf-462b-bf94-0b5742f1fe0e/print/",
+    "registrantId": 401111508,
+    "clientId": 76400
+  }
+]
